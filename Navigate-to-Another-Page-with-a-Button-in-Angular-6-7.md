@@ -1,5 +1,25 @@
 In this article, I show you how to navigate from one to another page using an anchor tag or button in Angular 6/7/8.
 
+Let's first configure routing like this:
+```html
+import { EmployeeDetailsComponent } from './employee-details/employee-details.component';
+import { CreateEmployeeComponent } from './create-employee/create-employee.component';
+import { NgModule } from '@angular/core';
+import { Routes, RouterModule } from '@angular/router';
+import { EmployeeListComponent } from './employee-list/employee-list.component';
+
+const routes: Routes = [
+  { path: '', redirectTo: 'employee', pathMatch: 'full' },
+  { path: 'employees', component: EmployeeListComponent },
+  { path: 'add', component: CreateEmployeeComponent },
+];
+
+@NgModule({
+  imports: [RouterModule.forRoot(routes)],
+  exports: [RouterModule]
+})
+export class AppRoutingModule { }
+```
 # Using Router links
 After Angular v4 we can directly add a routerLink attribute on the button. 
 Consider the following template:
@@ -23,26 +43,8 @@ From the above code:
  <a routerLink="employees" class="nav-link" routerLinkActive="active">Employee List</a>
 <a routerLink="add" class="nav-link" routerLinkActive="active">Add Employee</a>
 ```
-The routerLink="employees" and  routerLink="add" are configured in app.routing.module.ts:
-```html
-import { EmployeeDetailsComponent } from './employee-details/employee-details.component';
-import { CreateEmployeeComponent } from './create-employee/create-employee.component';
-import { NgModule } from '@angular/core';
-import { Routes, RouterModule } from '@angular/router';
-import { EmployeeListComponent } from './employee-list/employee-list.component';
+Note that the routerLink="employees" and  routerLink="add" are configured in app.routing.module.ts:
 
-const routes: Routes = [
-  { path: '', redirectTo: 'employee', pathMatch: 'full' },
-  { path: 'employees', component: EmployeeListComponent },
-  { path: 'add', component: CreateEmployeeComponent },
-];
-
-@NgModule({
-  imports: [RouterModule.forRoot(routes)],
-  exports: [RouterModule]
-})
-export class AppRoutingModule { }
-```
 # Navigate on Button Click
 Step 1: Import router module
 ```
