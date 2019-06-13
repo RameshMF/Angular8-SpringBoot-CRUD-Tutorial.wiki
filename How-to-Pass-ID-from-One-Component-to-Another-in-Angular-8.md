@@ -13,17 +13,17 @@ First, we will see how to navigate from one component to another component and t
 
 # Router
 It is used to navigate from one component to another component. To use a Router in any component, follow the steps. 
-1. Import Router: Import Router as follows.
+## Step 1: Import Router
 ```typescript
 import { Router } from '@angular/router'; 
 ```
-2. Router Instance: 
+## Step 2: Router Instance
 Make Router service available in component using dependency injection with a constructor.
 ```typescript
 constructor(private router: Router) { 
 } 
 ```
-3. Using Router navigate():
+Step 3: Using Router navigate()
 
 Call navigate() method of Router and pass path and parameter if any, to navigate from one component to another component. Find the code snippet.
 ```typescript
@@ -85,13 +85,11 @@ Make ActivatedRoute available in component using dependency injection with a con
 ```typescript
   constructor(private route: ActivatedRoute,private employeeService: EmployeeService) { }
 ```
-## Step 3: Routing with Parameters:
+## Step 3: Routing with Parameters
 Now suppose a URL /details/100 is being accessed. To understand the fetching of a parameter, find the mapping of a component which we configure in the module.
 ```typescript
   { path: 'details/:id', component: EmployeeDetailsComponent }
 ```
-
-
 URL /details/100 will invoke EmployeeDetailsComponent . The path parameter will be accessed by id as given in path mapping with a component. 
 
 Here is code to fetch id from URL:
