@@ -1,7 +1,7 @@
 In this article, I show you how to navigate from one to another page using an anchor tag or button in Angular 6/7/8.
 
 Let's first configure routing like this:
-```html
+```typescript
 import { EmployeeDetailsComponent } from './employee-details/employee-details.component';
 import { CreateEmployeeComponent } from './create-employee/create-employee.component';
 import { NgModule } from '@angular/core';
@@ -47,19 +47,21 @@ Note that the routerLink="employees" and  routerLink="add" are configured in app
 
 # Navigate on Button Click
 Step 1: Import router module
-```
+```typescript
 import { Router } from '@angular/router';
 ```
 Step 2: You have to inject Router in the constructor like this:
-```
+```typescript
   constructor(private router: Router) { }
 ```
 Step 3: Usage
-```
+```typescript
 this.router.navigate(['/employees']);
 ```
+
 Here is complete typescript file:
-```
+
+```typescript
 import { EmployeeService } from './../employee.service';
 import { Employee } from './../employee';
 import { Component, OnInit } from '@angular/core';
