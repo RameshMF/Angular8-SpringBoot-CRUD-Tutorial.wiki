@@ -70,6 +70,7 @@ ng new angular8-helloworld-example-tutorial
 ```
 # Create Angular Service & Components
 Let's auto-generate service and components using Angular CLI. Change your project directory to angular8-helloworld-example-tutorial\src\app and run the following commands:
+```
 - ng g s hello-world
 – ng g c hello-world
 – ng g c menu
@@ -272,6 +273,13 @@ Let's run the above developed Angular App with a command:
 ```
 ng serve
 ```
-# Demo
+By default, the Angular app runs on 4200 port but you can change default port with the following command:
+```
+ng serve --port 4204
+```
+Hit http://localhost:4200/ link on browser will open below page on the screen.
+
+
+diagram here
 
 
