@@ -96,7 +96,7 @@ Package                      Version
 @schematics/update           0.800.1
 rxjs                         6.4.0
 ```
-# Create Angular 7 client application using Angular CLI
+# Create Angular 8 client application using Angular CLI
 The Angular CLI is a command-line interface tool that you use to initialize, develop, scaffold, and maintain Angular applications. 
 
 If you are new to Angular CLI then check out official documentation at https://cli.angular.io.
