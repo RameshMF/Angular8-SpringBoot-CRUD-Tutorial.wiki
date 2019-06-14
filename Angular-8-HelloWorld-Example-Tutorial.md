@@ -140,7 +140,8 @@ export class MessageModel {
     }
 }
 ```
-# HelloWorldComponent - hello-world.component.ts
+# hello-world.component.ts -> HelloWorldComponent
+The hello-world.component.ts defines the logic associated HelloWorldComponent.
 ```typescript
 import { Component, OnInit } from '@angular/core';
 import { Router, ActivatedRoute } from '@angular/router';
@@ -166,12 +167,14 @@ export class HelloWorldComponent implements OnInit {
 }
 ```
 # hello-world.component.html
+The hello-world.component.html defines the HTML template associated with the HelloWorldComponent.
 ```html
 <div class="container">
   Message from server ->  <h1>{{this.welcomeMessage}}</h1>
 </div>
 ```
-# MenuComponent - menu.component.ts
+# menu.component.ts -> MenuComponent
+The menu.component.ts file defines the logic for the manu component, named MenuComponent.
 ```typescript
 import { Component, OnInit } from '@angular/core';
 
@@ -192,6 +195,7 @@ export class MenuComponent implements OnInit {
 }
 ```
 # menu.component.html
+The menu.component.html defines the HTML template associated with the MenuComponent.
 ```html
 <header>
   <nav class="navbar navbar-expand-md navbar-dark bg-dark">
@@ -203,8 +207,11 @@ export class MenuComponent implements OnInit {
 </header>
 
 ```
-# AppModule
+# Define Root Module - AppModule
+The app.module.ts file defines the root module, named AppModule, that tells Angular how to assemble the application. Initially declares only the AppComponent. As you add more components to the app, they must be declared here.
 
+Every application has at least one Angular module, the root module that you bootstrap to launch the application. By convention, it is usually called AppModule.
+Here is the code for AppModule:
 ```typescript
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
@@ -251,7 +258,9 @@ const routes: Routes = [
 })
 export class AppRoutingModule { }
 ```
-# AppComponent
+# app.component.ts -> AppComponent
+The app.component.ts file defines the logic for the app's root component, named AppComponent. The view associated with this root component becomes the root of the view hierarchy as you add components and services to your application.
+
 ```typescript
 import { Component } from '@angular/core';
 
@@ -265,6 +274,8 @@ export class AppComponent {
 }
 ```
 # app.component.html
+The app.component.html file defines the HTML template associated with the root AppComponent.
+
 ```html
 <app-menu></app-menu>
 <router-outlet></router-outlet>
