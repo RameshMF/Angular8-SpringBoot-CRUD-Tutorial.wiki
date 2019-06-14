@@ -204,6 +204,7 @@ export class MenuComponent implements OnInit {
 
 ```
 # AppModule
+
 ```typescript
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
