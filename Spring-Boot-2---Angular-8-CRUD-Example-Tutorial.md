@@ -172,6 +172,7 @@ Use NPM to download Bootstrap & JQuery. Bootstrap and jQuery will be installed i
 npm install bootstrap jquery --save
 ```
 Configure installed Bootstrap & JQuery in an angular.json file:
+```
 ...
  
 "styles": [
@@ -184,6 +185,7 @@ Configure installed Bootstrap & JQuery in an angular.json file:
 ]
  
 ...
+```
 If bootstrap won't work then try to import bootstrap CSS in style.css like:
 ```css
 /* You can add global styles to this file, and also import other style files */
