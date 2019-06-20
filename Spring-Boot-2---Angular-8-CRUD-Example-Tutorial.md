@@ -202,10 +202,12 @@ If bootstrap won't work then try to import bootstrap CSS in style.css like:
 ```
 Let's discuss each of the above generate components and service files and we will customize it as per our requirement.
 
-# package.json - Configure Dependencies
-This file Configures npm package dependencies that are available to all projects in the workspace.
+# npm package.json - Configure Dependencies
+Path: /package.json
+The package.json file contains project configuration information including package dependencies which get installed when you run npm install.
+
 Note that angular version 8.0.0 in dependencies section in below file.
-```
+```json
 {
   "name": "angular8-springboot-client",
   "version": "0.0.0",
@@ -256,9 +258,11 @@ Note that angular version 8.0.0 in dependencies section in below file.
   }
 }
 ```
-# Create Employee class - employee.ts
+# Create Employee class
+**Path - src/app/employee.ts**
+
 Before defining the EmployeeListComponent, let’s define an Employee class for working with employees. create a new file employee.ts inside src/app folder and add the following code to it -
-```
+```typescript
 export class Employee {
     id: number;
     firstName: string;
@@ -267,9 +271,11 @@ export class Employee {
     active: boolean;
 }
 ```
-# Creating Employee List Page and Components
-## EmployeeListComponent - employee-list.component.ts
-Let's update EmployeeListComponent component which will be used to display a list of employee, create a new employee, and delete an employee.
+# Creating Employee List Template and Component
+## Employee List Component
+**Path - src/app/employee-list/employee-list.component.ts**
+
+Let's create EmployeeListComponent component which will be used to display a list of employee, create a new employee, and delete an employee.
 
 Update/remove the content of employee-list.component.ts inside src/app directory and add the following code to it -
 ```typescript
@@ -314,7 +320,8 @@ export class EmployeeListComponent implements OnInit {
   }
 }
 ```
-## EmployeeListComponent - employee-list.component.html
+## Employee List Template
+Path - src/app/employee-list/employee-list.component.html
 Update employee-list.component.html file with the following code to it -
 ```html
 <div class="panel panel-primary">
@@ -345,8 +352,10 @@ Update employee-list.component.html file with the following code to it -
   </div>
 </div>
 ```
-# Create Add Employee Page and Component
-## CreateEmployeeComponent - create-employee.component.ts
+# Create Add Employee Template and Component
+## Create Employee Component
+**Path - src/app/create-employee/create-employee.component.ts**
+
 CreateEmployeeComponent is used to create and handle a new employee form data. Add the following code to it -
 ```typescript
 import { EmployeeService } from '../employee.service';
@@ -392,7 +401,9 @@ export class CreateEmployeeComponent implements OnInit {
   }
 }
 ```
-## CreateEmployeeComponent - create-employee.component.html
+## Create Employee Template
+**Path - src/app/create-employee/create-employee.component.html**
+
 The create-employee.component.html shows the add employee HTML form. Add folowing code to it -
 ```html
 <h3>Create Employee</h3>
@@ -422,10 +433,11 @@ The create-employee.component.html shows the add employee HTML form. Add folowin
   <!-- <button class="btn btn-success" (click)="newEmployee()">Add</button> -->
 </div>
 ```
-# Create View Employee Details Page and Component
+# Create View Employee Details Template and Component
 Here we create view employee details functionality. Let's create a HTML template and component of Employee details functionality.
 
-## EmployeeDetailsComponent - employee-details.component.ts
+## Employee Details Component
+**Path - src/app/employee-details/employee-details.component.ts**
 
 The EmployeeDetailsComponent component used to display a particular employee detail. Add the following code to it - 
 ```typescript
@@ -465,7 +477,9 @@ export class EmployeeDetailsComponent implements OnInit {
   }
 }
 ```
-## EmployeeDetailsComponent - employee-details.component.html
+## Employee Details Component Template
+**Path - src/app/employee-details/employee-details.component.html**
+
 The employee-details.component.html display a particular employee detail. Add folowing code to it -
 ```html
 <h2>Employee Details</h2> 
@@ -487,7 +501,9 @@ The employee-details.component.html display a particular employee detail. Add fo
 <br>
 <button (click)="list()" class="btn btn-primary">Back to Employee List</button><br>
 ```
-# EmployeeService - employee-list.component.ts
+# Employee Service 
+**Path - src/app/employee.service.ts**
+
 The EmployeeService will be used to get the data from backend by calling spring boot APIs. Update the employee.service.ts file inside src/app directory with the following code to it -
 ```typescript
 import { Injectable } from '@angular/core';
@@ -524,8 +540,10 @@ export class EmployeeService {
   }
 }
 ```
-# Configure Routing
-## AppRoutingModule - app-routing.module.ts
+# App Routing Module
+**Path: /src/app/app.routing.module.ts**
+
+Routing for the Angular app is configured as an array of Routes, each component is mapped to a path so the Angular Router knows which component to display based on the URL in the browser address bar.
 ```typescript
 import { EmployeeDetailsComponent } from './employee-details/employee-details.component';
 import { CreateEmployeeComponent } from './create-employee/create-employee.component';
@@ -546,9 +564,11 @@ const routes: Routes = [
 })
 export class AppRoutingModule { }
 ```
-# Update App Component, Template and Module
-## AppComponent - app/app.component.ts
-Defines the logic for the app's root component, named AppComponent. The view associated with this root component becomes the root of the view hierarchy as you add components and services to your app.
+# App Component
+**Path: /src/app/app.component.ts**
+
+The app component is the root component of the application, it defines the root tag of the app as <app-root></app-root> with the selector property of the @Component decorator.
+
 ```typescript
 import { Component } from '@angular/core';
 
@@ -561,7 +581,9 @@ export class AppComponent {
   title = 'Angular 8 + Spring Boot 2 CRUD Tutorial';
 }
 ```
-## app.component.html
+# App Component Template
+**Path: /src/app/app.component.html**
+
 Defines the HTML template associated with the root AppComponent.
 ```html
 <nav class="navbar navbar-expand-sm bg-primary navbar-dark">
@@ -575,8 +597,6 @@ Defines the HTML template associated with the root AppComponent.
     </li>
   </ul>
 </nav>
-
-
 <div class="container">
   <br>
   <h2 style="text-align: center;">{{title}}</h2>
@@ -594,7 +614,9 @@ Defines the HTML template associated with the root AppComponent.
   </div>
 </footer>
 ```
-## app.module.ts
+# App Module
+**Path: /src/app/app.module.ts**
+
 Defines the root module, named AppModule, that tells Angular how to assemble the application. Initially declares only the AppComponent. As you add more components to the app, they must be declared here.
 ```typescript
 import { BrowserModule } from '@angular/platform-browser';
@@ -625,6 +647,82 @@ import { HttpClientModule } from '@angular/common/http';
 export class AppModule { }
 ```
 
+# Main Index Html File
+**Path: /src/index.html**
+
+The main index.html file is the initial page loaded by the browser that kicks everything off. Webpack bundles all of the javascript files together and injects them into the body of the index.html page so the scripts get loaded and executed by the browser.
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Angular8SpringbootClient</title>
+  <base href="/">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>
+```
+# Main (Bootstrap) File
+**Path: /src/main.ts**
+
+The main file is the entry point used by angular to launch and bootstrap the application.
+```typescript
+import { enableProdMode } from '@angular/core';
+import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
+
+import { AppModule } from './app/app.module';
+import { environment } from './environments/environment';
+
+if (environment.production) {
+  enableProdMode();
+}
+
+platformBrowserDynamic().bootstrapModule(AppModule)
+  .catch(err => console.error(err));
+```
+
+# Polyfills
+**Path: /src/polyfills.ts**
+
+Some features used by Angular 8 are not yet supported natively by all major browsers, polyfills are used to add support for features where necessary so your Angular 8 application works across all major browsers.
+```typescript
+import 'core-js/features/reflect';
+import 'zone.js/dist/zone';
+```
+
+# TypeScript tsconfig.json
+**Path: /tsconfig.json**
+
+The tsconfig.json file configures how the TypeScript compiler will convert TypeScript into JavaScript that is understood by the browser. More information is available on the TypeScript docs.
+```json
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": "./",
+    "outDir": "./dist/out-tsc",
+    "sourceMap": true,
+    "declaration": false,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "typeRoots": [
+      "node_modules/@types"
+    ],
+    "lib": [
+      "es2018",
+      "dom"
+    ]
+  }
+}
+```
 # Running Angular 8 Client Application
 Let's run the above developed Angular App with a command:
 ```ng serve
