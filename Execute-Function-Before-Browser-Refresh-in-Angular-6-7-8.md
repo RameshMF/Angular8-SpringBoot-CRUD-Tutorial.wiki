@@ -1,0 +1,1 @@
+https://www.javaguides.net/2019/08/execute-function-before-browser-refresh-in-angular.html
