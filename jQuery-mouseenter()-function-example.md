@@ -10,10 +10,11 @@ $(selector).mouseenter( [eventData ], handler )
 ```
 * eventData - An object containing data that will be passed to the event handler.
 * handler - A function to execute each time the event is triggered.
-```
+
 # Examples
 ## Example 1
 Show texts when mouseenter and mouseout event triggering. mouseover fires when the pointer moves into the child element as well, while mouseenter fires only when the pointer moves into the bound element.
+
 ```html
 <!doctype html>
 <html lang="en">
