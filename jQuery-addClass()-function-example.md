@@ -1,3 +1,5 @@
+jQuery addClass() function is used to add one or more classes to the selected elements
+
 # Description
 Adds the specified class(es) to each element in the set of matched elements.
 # Syntax
@@ -10,9 +12,7 @@ One or more space-separated classes to be added to the class attribute of each m
 ```javascript
 .addClass( function )
 ```
-function
-Type: Function( Integer index, String currentClassName ) => String
-A function returning one or more space-separated class names to be added to the existing class name(s). Receives the index position of the element in the set and the existing class name(s) as arguments. Within the function, this refers to the current element in the set.
+function - A function returning one or more space-separated class names to be added to the existing class name(s). Receives the index position of the element in the set and the existing class name(s) as arguments. Within the function, this refers to the current element in the set.
 
 # Examples
 ## Example 1
