@@ -25,7 +25,7 @@ To observe this method in action, set up a basic Ajax load request:
                 $(".log").text("Triggered ajaxComplete handler.");
             });
             $("button").click(function() {
-                $("#txt").load("demo_ajax_load.asp");
+                $("#txt").load("https://www.w3schools.com/jquery/demo_ajax_load.asp");
             });
         });
     </script>
@@ -39,7 +39,7 @@ To observe this method in action, set up a basic Ajax load request:
 
     <button>Change Content</button>
 
-    <div id="wait" style="display:none;width:69px;height:89px;border:1px solid black;position:absolute;top:50%;left:50%;padding:2px;"><img src='demo_wait.gif' width="64" height="64" /><br>Loading..</div>
+    <div id="wait"></div>
 
     <div class="log"></div>
 
