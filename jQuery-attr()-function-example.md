@@ -48,7 +48,7 @@ $( "input" )
 </html>
 ```
 ## Example 2
-```<html>
+```html
 <!DOCTYPE html>
 <html>
 <head>
