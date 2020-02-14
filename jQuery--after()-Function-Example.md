@@ -27,7 +27,7 @@ A function that returns an HTML string, DOM element(s), text node(s), or jQuery 
 # Examples
 ## Example 1
 Inserts some HTML after all paragraphs.
-```<html>
+```html
 <!doctype html>
 <html lang="en">
 
@@ -56,7 +56,7 @@ Inserts some HTML after all paragraphs.
 ```
 ## Example 2
 Inserts a DOM element after all paragraphs.
-```<html>
+```html
 <!doctype html>
 <html lang="en">
 
@@ -85,7 +85,7 @@ Inserts a DOM element after all paragraphs.
 ```
 ## Example 2
 Inserts a jQuery object (similar to an Array of DOM Elements) after all paragraphs.
-```<html>
+```html
 <!doctype html>
 <html lang="en">
 
