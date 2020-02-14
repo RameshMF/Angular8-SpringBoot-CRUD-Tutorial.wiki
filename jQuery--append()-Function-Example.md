@@ -1,3 +1,4 @@
+The append() method inserts specified content at the end of the selected elements.
 # Description
  Insert content, specified by the parameter, to the end of each element in the set of matched elements.
 
