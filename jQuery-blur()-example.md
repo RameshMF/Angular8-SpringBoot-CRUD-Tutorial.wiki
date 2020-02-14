@@ -43,7 +43,7 @@ paragraph 2
 paragraph 3
 ```
 # Example 2
-Attach a function to the blur event. The blur event occurs when the "<input>" field loses focus:
+Attach a function to the blur event. The blur event occurs when the "input text" field loses focus:
 ```html
 <!DOCTYPE html>
 <html>
