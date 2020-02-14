@@ -1,3 +1,4 @@
+The removeAttr() method removes one or more attributes from the selected elements.
 # Description
 Remove an attribute from each element in the set of matched elements.
 
