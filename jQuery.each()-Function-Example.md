@@ -61,6 +61,5 @@ Iterates through the array displaying each number as both a word and numeral
 
 </html>
 ```
-## Example 2
-
 # References
+https://api.jquery.com/jQuery.each/
