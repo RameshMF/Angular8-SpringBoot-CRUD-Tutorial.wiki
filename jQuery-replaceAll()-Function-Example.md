@@ -38,7 +38,7 @@ Replace all the paragraphs with bold words.
 </html>
 ```
 ## Example 2
-Replace all <p> elements with <h2> elements:
+
 ```html
 <!DOCTYPE html>
 <html>
