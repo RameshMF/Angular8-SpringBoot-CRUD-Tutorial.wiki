@@ -16,10 +16,10 @@ function
 Type: Function( Integer index, String className ) => String 
 A function returning one or more space-separated class names to be removed. Receives the index position of the element in the set and the old class value as arguments.
 
-# Examples
-## Example 1
+
+# Example 1
 Remove the class 'blue' from the matched elements.
-```<html>
+```html
 <!doctype html>
 <html lang="en">
 
@@ -64,9 +64,9 @@ Remove the class 'blue' from the matched elements.
 </html>
 ```
 
-## Example 2
+# Example 2
 Remove the class 'blue' and 'under' from the matched elements.
-```<html>
+```html
 <!doctype html>
 <html lang="en">
 
@@ -110,9 +110,9 @@ Remove the class 'blue' and 'under' from the matched elements.
 
 </html>
 ```
-## Example 3
+# Example 3
 Remove all the classes from the matched elements.
-```<html>
+```html
 <!doctype html>
 <html lang="en">
 
