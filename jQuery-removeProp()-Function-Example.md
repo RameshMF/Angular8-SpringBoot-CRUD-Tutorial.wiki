@@ -10,10 +10,10 @@ propertyName
 Type: String 
 The name of the property to remove.
 
-# Examples
-## Example 1
+
+# Example 1
 Set a numeric property on a paragraph and then remove it.
-```<html>
+```html
 <!doctype html>
 <html lang="en">
 
@@ -51,9 +51,9 @@ Set a numeric property on a paragraph and then remove it.
 </html>
 ```
 
-## Example 2
+# Example 2
 Add and remove a property named "color":
-```<html>
+```html
 <!DOCTYPE html>
 <html>
 
