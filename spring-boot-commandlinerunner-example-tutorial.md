@@ -179,5 +179,6 @@ public class MyRunner implements CommandLineRunner {
     }
 }
 ```
+Read complete example at https://www.javaguides.net/2019/06/spring-boot-crudrepository-example-tutorial.html.
 # Conclusion
 We have looked into different ways to use CommandLineRunner interface in spring boot application and how to use CommandLineRunner interface to insert records in database.
