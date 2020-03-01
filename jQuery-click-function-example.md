@@ -62,7 +62,7 @@ Second Paragraph
 Yet one more Paragraph
 ```
 ## Example 2
-```javascript
+```html
 <!DOCTYPE html>
 <html>
 
